@@ -13,5 +13,7 @@
 ## Galerie
 ## Contact
 
+**~~*~~**
+
 ## Responsive
 * menu burger /!\ menu déroulant
