@@ -1,5 +1,5 @@
 /!\ supprimer line-height et margin du p du footer
-le wrapper bleu ne doit pas être en display-flex !!!!
+* le wrapper bleu ne doit pas être en display-flex !!!!
 
 
 ## Page d'accueil 
