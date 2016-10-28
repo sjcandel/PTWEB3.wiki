@@ -22,6 +22,7 @@
 
 ## Archives
 * le texte n'est pas mis en forme (paragraphes coupés)
+* au déroulement, changer texte du bouton
 
 ## Galerie
 * boutons ne respectent pas la charte graphique
