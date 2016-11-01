@@ -1,3 +1,11 @@
+* barre de recherche moches
+* slogan page d'accueil - smartphone + remettre letter spacing
+* liens réseaux sociaux
+* ajouter effet survol boutons
+* background bleu foncé pour les filtres
+* ajouter titre archives
+
+
 /!\ supprimer line-height et margin du p du footer
 * le wrapper bleu ne doit pas être en display-flex !!!!
 
