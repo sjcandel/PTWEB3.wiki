@@ -1,3 +1,5 @@
+VALIDATOR !!!!!
+
 * barre de recherche moches
 * slogan page d'accueil - smartphone + remettre letter spacing
 * liens réseaux sociaux
