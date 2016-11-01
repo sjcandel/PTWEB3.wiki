@@ -6,4 +6,5 @@ VALIDATOR !!!!!
 * ajouter effet survol boutons
 * background bleu foncé pour les filtres
 * ajouter titre archives
+* alt images
 
