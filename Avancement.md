@@ -1,6 +1,6 @@
-VALIDATOR !!!!!
-+ beautify
+VALIDATOR !!!!! + beautify
 
+* supprimer mixItUp
 * importer polices mieux que ça
 * barre de recherche moches
 * slogan page d'accueil - smartphone + remettre letter spacing
